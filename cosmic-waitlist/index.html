@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Good things come to those who wait. Join our exclusive waitlist and be the first to receive notifications on project launch.">
+  <meta name="keywords" content="Waitlist, Premium Landing Page, Cosmic Design, Anti-Gravity, Modern UI">
+  <title>Cosmic Space | Waitlist</title>
+  
+  <!-- Stylings -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Anti-Gravity Cosmic Particles Canvas -->
+  <canvas id="cosmic-canvas"></canvas>
+
+  <!-- Deep space background accent glow -->
+  <div class="space-glow"></div>
+
+  <!-- Hero Content Center Container -->
+  <main class="hero-container">
+    <div class="content-wrapper">
+      
+      <!-- Subtle top branding element -->
+      <div class="cosmic-brand">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="brand-sparkle"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        <span>PROJECT ORION</span>
+      </div>
+
+      <!-- Main Headline -->
+      <h1 class="hero-headline">Good things come to those who wait<span>.</span></h1>
+      
+      <!-- Premium Subheadline -->
+      <p class="hero-subheadline">
+        An immersive, decentralized workspace designed for high-performance builders. We are crafting the future behind closed doors. Enter your email to secure early waitlist clearance.
+      </p>
+
+      <!-- Minimalist Waitlist Form -->
+      <form class="waitlist-form" id="waitlist-form" onsubmit="event.preventDefault(); handleWaitlistSubmit();">
+        <div class="input-glow-wrapper">
+          <input type="email" id="waitlist-email" placeholder="Enter your email address" required aria-label="Email Address">
+        </div>
+        <button type="submit" class="btn-notify">
+          Get Notified
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </button>
+      </form>
+
+      <!-- Success Feedback Container -->
+      <div class="waitlist-success" id="waitlist-success">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        <span>Clearance Secured. Welcome to Orion.</span>
+      </div>
+
+      <!-- Footer specs -->
+      <div class="cosmic-footer">
+        <span>BATCH SECURE 0x92</span>
+        <span class="divider">/</span>
+        <span>LAUNCHING FALL 2026</span>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Script Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
